@@ -69,8 +69,7 @@ plain ints.
 Important context: paho 2.x deprecates the v1 callback API itself, not
 just the unspecified default. Pinning `VERSION1` does NOT silence the
 warning — only `VERSION2` does, and it requires the new callback
-signatures. (Earlier commit `9f486b2` got this wrong; `55fcd52` is the
-real fix.)
+signatures.
 
 ## Common gotchas (for future debugging)
 
